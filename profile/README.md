@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://krindel.team">
-    <img src="./banner.svg" alt="Krindel: See the cost before you hit send." width="100%">
+    <img src="./banner.png" alt="Krindel: See the cost before you hit send." width="100%">
   </a>
 </p>
 
