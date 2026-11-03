@@ -6,8 +6,8 @@
 
 <p align="center">
   <a href="https://krindel.team"><img alt="Website" src="https://img.shields.io/badge/krindel.team-080b18?style=for-the-badge&logo=googlechrome&logoColor=5091f5"></a>
-  <a href="https://chat.krindel.team"><img alt="Krindel Chat" src="https://img.shields.io/badge/Krindel_Chat-try_it-8b6cf5?style=for-the-badge&labelColor=080b18"></a>
-  <img alt="Status" src="https://img.shields.io/badge/status-private_beta-5091f5?style=for-the-badge&labelColor=080b18">
+  <a href="https://chat.krindel.team"><img alt="Krindel Chat" src="https://img.shields.io/badge/Krindel_Chat-try_it-1f6bff?style=for-the-badge&labelColor=080b18"></a>
+  <img alt="Status" src="https://img.shields.io/badge/status-private_beta-3fc3ff?style=for-the-badge&labelColor=080b18">
 </p>
 
 <h3 align="center">Cost visibility, routing and governance for every AI prompt.</h3>
@@ -49,10 +49,20 @@
   <img alt="Chrome Extension" src="https://img.shields.io/badge/Chrome-Manifest_V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white">
 </p>
 
-## ✦ Get involved
+## ✦ Say hi
+
+<img align="right" src="./mascot.png" width="160" alt="Krindel's fennec fox mascot, waving">
+
+Krindel is in **private beta**. Want to see what your prompts really cost? Come say hi.
+
+<p>
+  <a href="https://krindel.team"><img alt="Join the beta" src="https://img.shields.io/badge/Join_the_beta-krindel.team-1f6bff?style=for-the-badge&labelColor=0b1a3a"></a>
+</p>
 
 - 🌐 **Website:** [krindel.team](https://krindel.team)
-- 🧪 **Private beta:** join from [krindel.team](https://krindel.team)
+- 💬 **Try Krindel Chat:** [chat.krindel.team](https://chat.krindel.team)
 - ✉️ **Contact:** [admin@krindel.team](mailto:admin@krindel.team)
+
+<br clear="right">
 
 <p align="center"><sub>Because every prompt has a cost.</sub></p>
