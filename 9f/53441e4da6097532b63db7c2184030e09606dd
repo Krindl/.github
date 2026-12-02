@@ -1,0 +1,19 @@
+profile/README.md
+  s_10cbfb6539a1f3::t_732bcf8a9f3f65 27,31-50,69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9f53441e4da6097532b63db7c2184030e09606dd",
+  "prompts": {},
+  "sessions": {
+    "s_10cbfb6539a1f3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "21d26ec1-2efa-48ea-a564-2e8d45464e0b",
+        "model": "unknown"
+      },
+      "human_author": "omgapnt <xs9569@gmail.com>"
+    }
+  }
+}
