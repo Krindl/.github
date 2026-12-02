@@ -24,9 +24,29 @@
 | Product | What it does |
 | --- | --- |
 | 🧩 **Krindel extension** | A browser extension for Chrome, Edge and Brave that estimates prompt cost in ChatGPT, Claude and Gemini, and flags secrets, personal data and prompt-injection patterns before you send. **In private beta.** |
-| 💬 **Krindel Chat** | A web chat that needs no account. Anonymous chats stay in the browser. Try it at [chat.krindel.team](https://chat.krindel.team). |
+| 💬 **Krindel Chat** | A web chat that needs no account. Anonymous chats stay in the browser, and signed-in history is opt-in and encrypted. Try it at [chat.krindel.team](https://chat.krindel.team). |
 | 🎨 **Creative Studio** | Generates images, video, audio and graphics, then saves what worked as reusable recipes scoped to each project. |
 | 🛡️ **Governed agents** | Agent runs with server-side budget ceilings, per-step limits and a tamper-evident audit trail. |
+
+## ✦ Inside Krindel Chat
+
+- **A router that picks the model for you.** The Standard Router chooses one concrete model per request from your access and what you asked for, and every reply names the model that actually answered.
+- **Numbers under every reply.** Paid users see time to first token, speed, token counts and cost on each answer, and a plain line when a fallback model stepped in.
+- **Honest failures.** A stopped reply stays visibly stopped, a reply that hit the length cap says so, and a failed turn explains why in one sentence with buttons to retry.
+- **Team controls (beta).** Workspaces, budgets with hard stops, spend views and policies that mask, block, route or cap what a team sends to models.
+- **Screening on every message.** The server checks each message for secrets, personal data and prompt-injection patterns.
+
+## ✦ Observability, end to end
+
+Krindel Chat now reports traces, logs and metrics over **OpenTelemetry**, from the browser through the edge to the model call:
+
+- 🧵 **Traces** follow each chat request through the Worker, the model call and background work, with orchestrator runs recorded when they settle.
+- 🌐 **Browser telemetry** sends page performance (Web Vitals), client error types and chat request timings, linked to the matching server trace. It carries no message text and is described in our [privacy policy](https://chat.krindel.team/privacy).
+- 📈 **Metrics** for chat requests flow through the same OTLP pipeline, next to per-request analytics.
+- 📜 **Structured logs** travel with their traces, so one request reads as one story.
+- 🔎 **An in-app trace viewer** lets operators browse exported traces from the admin console, without a third-party dashboard.
+
+Telemetry lands in our own collector on Cloudflare Workers and is kept for 90 days.
 
 ## ✦ Open source
 
@@ -46,6 +66,7 @@
   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-0B1120?style=flat-square&logo=tailwindcss&logoColor=38BDF8">
   <img alt="Cloudflare Workers" src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white">
+  <img alt="OpenTelemetry" src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white">
   <img alt="Chrome Extension" src="https://img.shields.io/badge/Chrome-Manifest_V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white">
 </p>
 
